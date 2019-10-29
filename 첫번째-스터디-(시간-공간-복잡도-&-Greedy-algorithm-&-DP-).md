@@ -195,8 +195,7 @@ int fibo(int n){
 }
 ```
 
-![complexityRecursion](/Users/Toothless/Desktop/yeddo/complexityRecursion.gif)
-
+![](https://blogfiles.pstatic.net/20160801_275/kks227_14700305083805XBuM_GIF/complexityRecursion_1.gif?type=w3)
 [출처] 동적 계획법(Dynamic Programming) (수정: 2019-02-07)|작성자 라이
 
 
