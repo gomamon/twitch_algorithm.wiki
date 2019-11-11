@@ -1,4 +1,4 @@
-* Trie
+## Trie
 efficient information reTrieval data structure
 
 ![](https://media.geeksforgeeks.org/wp-content/cdn-uploads/Trie.png)
@@ -137,6 +137,6 @@ int main() {
 
 
 ### 참고자료
-[geeksforgeeks](https://www.geeksforgeeks.org/trie-insert-and-search/)
-[Ries 마법의 슈퍼마리오](https://m.blog.naver.com/PostView.nhn?blogId=kks227&logNo=220938122295&proxyReferer=https%3A%2F%2Fwww.google.com%2F)
-[JASON 자손9319](https://jason9319.tistory.com/129)
+* [geeksforgeeks](https://www.geeksforgeeks.org/trie-insert-and-search/)
+* [Ries 마법의 슈퍼마리오](https://m.blog.naver.com/PostView.nhn?blogId=kks227&logNo=220938122295&proxyReferer=https%3A%2F%2Fwww.google.com%2F)
+* [JASON 자손9319](https://jason9319.tistory.com/129)
